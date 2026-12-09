@@ -1,223 +1,184 @@
 
-<!-- ============================================================
-     DINESH KUMAR R | GITHUB PROFILE
-     Network Engineering | Network Support | Cybersecurity
-     Theme: Cyber Terminal | Pink | Violet | Dark
-     ============================================================ -->
+<!-- ==================================================
+     DINESH KUMAR R | ENGINEERING PORTFOLIO
+     Design: Modern Professional | Navy | Electric Blue
+     ================================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&section=header&color=0:0D1117,50:3B0764,100:BE185D&text=DINESH%20KUMAR%20R&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=NETWORK%20ENGINEERING%20%7C%20NETWORK%20SUPPORT%20%7C%20CYBERSECURITY&descSize=14&descAlignY=65" alt="Dinesh Kumar R"/>
+# DINESH KUMAR R.
+
+### NETWORK ENGINEERING | IT INFRASTRUCTURE | CYBERSECURITY
+
+**Building reliable systems. Understanding networks. Securing technology.**
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=800&height=50&lines=Aspiring+Network+Engineer;Network+Support+Engineer;Python+%7C+Django+%7C+FastAPI;Cybersecurity+%26+Security+Monitoring;Learning.+Building.+Improving." alt="Typing SVG"/>
-</a>
-
-<br/><br/>
-
-<a href="mailto:dinesheeee56@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
 <a href="https://github.com/divyabharathi2006">
-<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-Portfolio-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<img src="https://img.shields.io/badge/LOCATION-Ranipet%2C%20India-6D28D9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+<a href="mailto:dinesheeee56@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=divyabharathi2006&style=for-the-badge&color=BE185D&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=45&lines=Aspiring+Network+Engineer;Network+Support+%26+Infrastructure;Python+%26+Backend+Development;Cybersecurity+%26+Monitoring;Always+Learning%2C+Always+Building" alt="Professional tagline"/>
 
 </div>
 
 ---
 
-## `$ whoami`
+## 01 / PROFILE
 
-```python
-class NetworkEngineer:
+I am **Dinesh Kumar R**, a Computer Science graduate with a strong interest in Network Engineering, IT Infrastructure, Network Troubleshooting, and Cybersecurity.
 
-    name = "Dinesh Kumar R"
-    role = "Aspiring Network Engineer"
-    location = "Ranipet, Tamil Nadu, India"
+My technical foundation includes networking fundamentals, Python development, backend applications, and database technologies.
 
-    education = "Bachelor of Computer Science"
+I enjoy exploring how systems communicate, how networks operate, and how technology can be made more secure and reliable.
 
-    interests = [
-        "Computer Networking",
-        "Network Infrastructure",
-        "Network Troubleshooting",
-        "Cybersecurity",
-        "Backend Development"
-    ]
-
-    networking = [
-        "TCP/IP",
-        "OSI Model",
-        "IPv4",
-        "Subnetting Fundamentals",
-        "Routing & Switching",
-        "VLAN Fundamentals",
-        "Ethernet",
-        "ARP"
-    ]
-
-    tools = [
-        "Wireshark",
-        "Nmap",
-        "Windows CMD",
-        "Linux CLI"
-    ]
-
-    programming = [
-        "Python",
-        "SQL",
-        "C++",
-        "HTML5",
-        "CSS"
-    ]
-
-    currently_learning = "Network Engineering & Security"
-
-    status = "Open to Entry-Level Opportunities"
-```
-
-I am a motivated Computer Science graduate with a foundation in Python programming, Django development, and Oracle Database fundamentals.
-
-I have practical exposure to backend application development, database interactions, security monitoring, and cloud storage projects.
-
-My primary interests are computer networking, network infrastructure, troubleshooting, and cybersecurity.
-
-My goal is to combine networking knowledge and programming skills to build reliable and secure IT environments.
+| Profile | Details |
+|:---|:---|
+| Name | Dinesh Kumar R |
+| Location | Ranipet, Tamil Nadu, India |
+| Education | Bachelor of Computer Science |
+| Primary Interest | Network Engineering |
+| Secondary Interest | Cybersecurity |
+| Development | Python & Backend Development |
+| Career Goal | Network Engineer / Network Support Engineer |
 
 ---
 
-## `$ ls ~/technical-skills`
+## 02 / TECHNICAL EXPERTISE
 
-### 🌐 Networking Fundamentals
-
-<img src="https://img.shields.io/badge/TCP%2FIP-BE185D?style=flat-square" alt="TCP/IP"/>
-<img src="https://img.shields.io/badge/OSI%20Model-BE185D?style=flat-square" alt="OSI Model"/>
-<img src="https://img.shields.io/badge/IPv4-BE185D?style=flat-square" alt="IPv4"/>
-<img src="https://img.shields.io/badge/Subnetting-BE185D?style=flat-square" alt="Subnetting"/>
-<img src="https://img.shields.io/badge/MAC%20Addressing-BE185D?style=flat-square" alt="MAC Addressing"/>
-<img src="https://img.shields.io/badge/TCP%20%2F%20UDP-BE185D?style=flat-square" alt="TCP UDP"/>
-
-### 🔀 Routing & Switching
-
-<img src="https://img.shields.io/badge/Static%20Routing-6D28D9?style=flat-square" alt="Static Routing"/>
-<img src="https://img.shields.io/badge/VLAN-6D28D9?style=flat-square" alt="VLAN"/>
-<img src="https://img.shields.io/badge/Ethernet-6D28D9?style=flat-square" alt="Ethernet"/>
-<img src="https://img.shields.io/badge/ARP-6D28D9?style=flat-square" alt="ARP"/>
-
-### 🛡️ Network Tools
-
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
-<img src="https://img.shields.io/badge/Nmap-4A90E2?style=flat-square" alt="Nmap"/>
-<img src="https://img.shields.io/badge/Windows%20CMD-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows CMD"/>
-<img src="https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux CLI"/>
-
-### 💻 Programming Languages
+### NETWORK ENGINEERING
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark" alt="Programming Languages"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/OSI%20Model-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/IPv4-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Subnetting-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/MAC%20Addressing-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/TCP%20%2F%20UDP-2563EB?style=flat-square"/>
 </p>
 
-### ⚙️ Frameworks & Databases
+### ROUTING & SWITCHING
 
 <p>
-<img src="https://skillicons.dev/icons?i=django,fastapi,sqlite,mysql&theme=dark" alt="Frameworks and Databases"/>
+<img src="https://img.shields.io/badge/Static%20Routing-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/VLAN-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/Ethernet-0891B2?style=flat-square"/>
+<img src="https://img.shields.io/badge/ARP-0891B2?style=flat-square"/>
 </p>
 
-Additional knowledge: Oracle Database Fundamentals.
-
-### 🧰 Development Tools
+### NETWORK ANALYSIS & TOOLS
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux&theme=dark" alt="Development Tools"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nmap-2563EB?style=flat-square"/>
+<img src="https://img.shields.io/badge/Windows%20CMD-0078D6?style=flat-square&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square&logo=linux&logoColor=black"/>
+</p>
+
+### PROGRAMMING
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js&theme=dark"/>
+</p>
+
+### FRAMEWORKS & DATABASES
+
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi,sqlite,mysql&theme=dark"/>
+</p>
+
+Additional knowledge: Oracle Database Fundamentals, SQL.
+
+### DEVELOPMENT ENVIRONMENT
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux&theme=dark"/>
 </p>
 
 ---
 
-## `$ ls ~/projects`
+## 03 / SELECTED PROJECTS
 
-### 01. CyberSentinel X
+### CYBERSENTINEL X
+**Network & Security Monitoring**
 
-<img src="https://img.shields.io/badge/PROJECT-SECURITY%20MONITORING-BE185D?style=flat-square" alt="Security Monitoring"/>
+A local-first security monitoring application.
 
-**Network & Security Monitoring Application**
-
-- Developing a local-first security monitoring application.
 - Windows security event review.
 - Authorized website security checks.
-- HTTP/HTTPS observations and connectivity diagnostics.
-- REST APIs and database-backed monitoring records.
+- HTTP/HTTPS observations.
+- Connectivity diagnostics.
+- REST API and database-backed monitoring records.
 
-**Technology:** Python · FastAPI · SQLite
+`PYTHON` `FASTAPI` `SQLITE`
 
-<a href="https://github.com/divyabharathi2006/CyberSentinel-AI-SOC">View Repository →</a>
+[VIEW SOURCE CODE →](https://github.com/divyabharathi2006/CyberSentinel-AI-SOC)
 
 ---
 
-### 02. Secure Cloud Storage Platform
+### SECURE CLOUD STORAGE PLATFORM
+**File Storage & Management**
 
-<img src="https://img.shields.io/badge/PROJECT-CLOUD%20STORAGE-6D28D9?style=flat-square" alt="Cloud Storage"/>
+A web-based file storage application.
 
-- Developed a web-based file-storage application.
-- Authenticated file uploads and downloads.
+- Authenticated file uploads.
+- File downloads.
 - File management functionality.
 
-**Technology:** Python · FastAPI · Database
+`PYTHON` `FASTAPI` `DATABASE`
 
-<a href="https://github.com/divyabharathi2006/Cloud-Storage">View Repository →</a>
+[VIEW SOURCE CODE →](https://github.com/divyabharathi2006/Cloud-Storage)
 
 ---
 
-### 03. Travel Safety for Women
+### TRAVEL SAFETY FOR WOMEN
+**Python Application Development**
 
-<img src="https://img.shields.io/badge/PROJECT-APPLICATION%20DEVELOPMENT-BE185D?style=flat-square" alt="Application Development"/>
-
-- Designed and developed a Python-based application.
+- Designed a Python-based application.
 - Focused on enhancing travel safety for women.
 - Implemented logical workflows and data-handling mechanisms.
 
-**Technology:** Python
+`PYTHON`
 
 ---
 
-### 04. ThreatScope — Security Operations Lab
+### THREATSCOPE
+**Security Operations Lab**
 
-<img src="https://img.shields.io/badge/PROJECT-CYBERSECURITY%20LAB-6D28D9?style=flat-square" alt="Cybersecurity Lab"/>
-
-- Security operations learning project.
-- Practical exploration of cybersecurity concepts.
+- Cybersecurity learning project.
+- Practical exploration of security operations concepts.
 - Focus on security operations fundamentals.
 
 ---
 
-## `$ cat experience.txt`
+## 04 / PROFESSIONAL EXPERIENCE
 
-### Python with Django Intern — Red Back
+### PYTHON WITH DJANGO INTERN
+
+**Red Back**
 
 - Assisted in developing basic Django-based web applications.
-- Learned backend development concepts and database interactions.
-- Gained exposure to Python programming and application development.
+- Learned backend development concepts.
+- Worked with database interaction fundamentals.
+- Gained exposure to Python application development.
 
 ---
 
-## `$ cat certifications.txt`
+## 05 / CERTIFICATIONS
 
-| Certification | Status |
+| Certification | Completion |
 |:---|:---|
 | Advanced Data Science with Python | Completed |
 | Oracle Database Foundation | Completed |
 
 ---
 
-## `$ cat education.txt`
+## 06 / EDUCATION
 
 **Bachelor of Computer Science**
 
@@ -225,6 +186,8 @@ SSS College of Arts and Science
 Arcot, Tamil Nadu
 
 GPA: **7.2**
+
+<br/>
 
 **Higher Secondary Education (12th)**
 
@@ -235,73 +198,65 @@ Percentage: **52%**
 
 ---
 
-## `$ git stats --all`
+## 07 / GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=divyabharathi2006&show_icons=true&theme=tokyonight&hide_border=true&title_color=F472B6&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=divyabharathi2006&show_icons=true&hide_border=true&theme=transparent&title_color=38BDF8&icon_color=38BDF8&text_color=94A3B8"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyabharathi2006&layout=compact&theme=tokyonight&hide_border=true&title_color=F472B6&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyabharathi2006&layout=compact&hide_border=true&theme=transparent&title_color=38BDF8&text_color=94A3B8"/>
 
 <br/><br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=divyabharathi2006&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=F472B6&fire=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=F472B6&sideLabels=A78BFA&dates=8B949E" alt="GitHub Contribution Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=divyabharathi2006&theme=transparent&hide_border=true&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=divyabharathi2006&bg_color=00000000&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
 
 </div>
 
 ---
 
-## `$ contribution --activity`
+## 08 / CURRENT CAREER DIRECTION
 
-<div align="center">
+My professional interests include:
 
-<a href="https://github.com/divyabharathi2006?tab=repositories">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=divyabharathi2006&bg_color=0D1117&color=F472B6&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
-</a>
+- Network Engineer
+- Network Support Engineer
+- IT Support Engineer
+- Junior Security Engineer
 
-</div>
+**Core areas of interest:**
 
----
-
-## `$ ping dinesh-kumar`
-
-```console
-$ ping dinesh-kumar
-
-Connecting to Dinesh Kumar R...
-
-[ONLINE] Network Engineering
-[ONLINE] Network Support
-[ONLINE] Cybersecurity
-[ONLINE] Python Development
-[ONLINE] Continuous Learning
-
-Connection established.
-
-Status: READY TO COLLABORATE
-Packet loss: 0%
-```
+Network troubleshooting · TCP/IP · Routing & Switching · Infrastructure · Security Monitoring
 
 ---
 
-## `$ connect --with-me`
+## 09 / CONNECT
 
 <div align="center">
+
+### HAVE A PROJECT OR OPPORTUNITY?
+
+I'm interested in learning, collaborating, and contributing to meaningful technology projects.
+
+<br/>
 
 <a href="mailto:dinesheeee56@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+<img src="https://img.shields.io/badge/EMAIL-DINESHEEEE56%40GMAIL.COM-2563EB?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://github.com/divyabharathi2006">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-DIVYABHARATHI2006-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&section=footer&color=0:0D1117,50:3B0764,100:BE185D" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=75&section=footer&color=0:0F172A,50:1E3A8A,100:0284C7" width="100%" alt="Footer"/>
 
-### Think Different. Build Better. Stay Curious.
+**ENGINEER YOUR FUTURE. BUILD WITH PURPOSE.**
 
-<sub>© Dinesh Kumar R | Network Engineering • Cybersecurity • Development</sub>
+<sub>© Dinesh Kumar R | Engineering Portfolio</sub>
 
 </div>
