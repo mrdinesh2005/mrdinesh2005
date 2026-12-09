@@ -21,7 +21,7 @@
 <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="https://github.com/divyabharathi2006">
+<a href="https://github.com/mrdinesh2005">
 <img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
@@ -29,7 +29,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=divyabharathi2006&style=for-the-badge&color=BE185D&label=PROFILE+VIEWS" alt="Profile Views"/>
+<img src="https://komarev.com/ghpvc/?username=mrdinesh2005&style=for-the-badge&color=BE185D&label=PROFILE+VIEWS" alt="Profile Views"/>
 
 </div>
 
@@ -158,7 +158,7 @@ Additional knowledge: Oracle Database Fundamentals.
 
 **Technology:** Python · FastAPI · SQLite
 
-<a href="https://github.com/divyabharathi2006/CyberSentinel-AI-SOC">View Repository →</a>
+<a href="https://github.com/mrdinesh2005/CyberSentinel-AI-SOC">View Repository →</a>
 
 ---
 
@@ -172,7 +172,7 @@ Additional knowledge: Oracle Database Fundamentals.
 
 **Technology:** Python · FastAPI · Database
 
-<a href="https://github.com/divyabharathi2006/Cloud-Storage">View Repository →</a>
+<a href="https://github.com/mrdinesh2005/Cloud-Storage">View Repository →</a>
 
 ---
 
@@ -239,13 +239,13 @@ Percentage: **52%**
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=divyabharathi2006&show_icons=true&theme=tokyonight&hide_border=true&title_color=F472B6&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=mrdinesh2005&show_icons=true&theme=tokyonight&hide_border=true&title_color=F472B6&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyabharathi2006&layout=compact&theme=tokyonight&hide_border=true&title_color=F472B6&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrdinesh2005&layout=compact&theme=tokyonight&hide_border=true&title_color=F472B6&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="85%" src="https://streak-stats.demolab.com?user=divyabharathi2006&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=F472B6&fire=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=F472B6&sideLabels=A78BFA&dates=8B949E" alt="GitHub Contribution Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=mrdinesh2005&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=F472B6&fire=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=F472B6&sideLabels=A78BFA&dates=8B949E" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -255,8 +255,8 @@ Percentage: **52%**
 
 <div align="center">
 
-<a href="https://github.com/divyabharathi2006?tab=repositories">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=divyabharathi2006&bg_color=0D1117&color=F472B6&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
+<a href="https://github.com/mrdinesh2005?tab=repositories">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mrdinesh2005&bg_color=0D1117&color=F472B6&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
 </a>
 
 </div>
@@ -292,7 +292,7 @@ Packet loss: 0%
 <img src="https://img.shields.io/badge/Gmail-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>
 
-<a href="https://github.com/divyabharathi2006">
+<a href="https://github.com/mrdinesh2005">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
