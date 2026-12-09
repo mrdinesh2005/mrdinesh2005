@@ -1,0 +1,64 @@
+name: Generate and Publish Snake
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "0 0 * * *"
+
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate and Publish Snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      # STEP 1: Force SHA-1 for GitHub compatibility
+      - name: Configure Git Object Format
+        run: |
+          git config --global init.defaultObjectFormat sha1
+          echo "Git version:"
+          git --version
+          echo "Configured object format:"
+          git config --global --get init.defaultObjectFormat
+
+      # STEP 2: Generate contribution snake
+      # Violet contribution grid + pink snake to match the profile theme.
+      # color_dots takes exactly 5 colors: no contributions first, then low to high.
+      - name: Generate Contribution Snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: divyabharathi2006
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#DB2777&color_dots=#EBEDF0,#C4B5FD,#8B5CF6,#6D28D9,#4C1D95
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#FF69B4&color_dots=#161B22,#4C1D95,#6D28D9,#8B5CF6,#C4B5FD
+
+      # STEP 3: Verify SVG files
+      - name: Verify SVG Files
+        run: |
+          test -s dist/github-contribution-grid-snake.svg
+          test -s dist/github-contribution-grid-snake-dark.svg
+          echo "Both SVG files generated successfully!"
+
+      # STEP 4: Publish to output branch
+      - name: Publish Contribution Snake
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          force_orphan: true
+          user_name: github-actions[bot]
+          user_email: 41898282+github-actions[bot]@users.noreply.github.com
