@@ -1,26 +1,37 @@
-&#x20;\<!-- =========================================================      DINESH KUMAR R | GITHUB PROFILE README      Theme: Cyber Terminal | Pink | Violet | Dark      ========================================================= -->
 
-\<div align="center">
+<!-- ============================================================
+     DINESH KUMAR R | GITHUB PROFILE
+     Network Engineering | Network Support | Cybersecurity
+     Theme: Cyber Terminal | Pink | Violet | Dark
+     ============================================================ -->
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=210&section=header&color=0:0D1117,50:3B0764,100\:BE185D&text=DINESH%20KUMAR%20R&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=NETWORK%20ENGINEERING%20%7C%20NETWORK%20SUPPORT%20%7C%20CYBERSECURITY&descSize=14&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&height=210\&section=header\&color=0:0D1117,50:3B0764,100\:BE185D\&text=DINESH%20KUMAR%20R\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=40\&animation=fadeIn\&desc=NETWORK%20ENGINEERING%20%7C%20NETWORK%20SUPPORT%20%7C%20CYBERSECURITY\&descSize=14\&descAlignY=65)" alt="Dinesh Kumar R"/>
+<div align="center">
 
-\<br/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&section=header&color=0:0D1117,50:3B0764,100:BE185D&text=DINESH%20KUMAR%20R&fontSize=48&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn&desc=NETWORK%20ENGINEERING%20%7C%20NETWORK%20SUPPORT%20%7C%20CYBERSECURITY&descSize=14&descAlignY=65" alt="Dinesh Kumar R"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=850&height=50&lines=Aspiring+Network+Engineer;Network+Support+%26+IT+Infrastructure;Python+%7C+Django+%7C+FastAPI;Cybersecurity+%26+Security+Monitoring;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=19\&duration=3000\&pause=1000\&color=F472B6\&center=true\&vCenter=true\&width=850\&height=50\&lines=Aspiring+Network+Engineer;Network+Support+%26+IT+Infrastructure;Python+%7C+Django+%7C+FastAPI;Cybersecurity+%26+Security+Monitoring;Always+Learning.+Always+Building)." alt="Typing animation"/>
+<br/>
 
-\<br/>
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=F472B6&center=true&vCenter=true&width=800&height=50&lines=Aspiring+Network+Engineer;Network+Support+Engineer;Python+%7C+Django+%7C+FastAPI;Cybersecurity+%26+Security+Monitoring;Learning.+Building.+Improving." alt="Typing SVG"/>
+</a>
 
-\<a href="mailto\:dinesheeee56\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-CONTACT%20ME-BE185D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-CONTACT%20ME-BE185D?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
-\<img src="[https://img.shields.io/badge/LOCATION-RANIPET%2C%20INDIA-6D28D9?style=for-the-badge&logo=googlemaps&logoColor=white](https://img.shields.io/badge/LOCATION-RANIPET%2C%20INDIA-6D28D9?style=for-the-badge\&logo=googlemaps\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/OPEN%20TO-NETWORK%20ROLES-16A34A?style=for-the-badge&logo=target&logoColor=white](https://img.shields.io/badge/OPEN%20TO-NETWORK%20ROLES-16A34A?style=for-the-badge\&logo=target\&logoColor=white)"/>
+<br/><br/>
 
-\<br/>\<br/>
+<a href="mailto:dinesheeee56@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<img src="[https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat-square&color=F472B6&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME\&style=flat-square\&color=F472B6\&label=PROFILE+VIEWS)"/>
+<a href="https://github.com/divyabharathi2006">
+<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\</div>
+<img src="https://img.shields.io/badge/LOCATION-Ranipet%2C%20India-6D28D9?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=divyabharathi2006&style=for-the-badge&color=BE185D&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+</div>
 
 ---
 
@@ -30,9 +41,7 @@
 class NetworkEngineer:
 
     name = "Dinesh Kumar R"
-
     role = "Aspiring Network Engineer"
-
     location = "Ranipet, Tamil Nadu, India"
 
     education = "Bachelor of Computer Science"
@@ -73,17 +82,16 @@ class NetworkEngineer:
 
     currently_learning = "Network Engineering & Security"
 
-    open_to = [
-        "Network Engineer",
-        "Network Support Engineer",
-        "IT Support Engineer",
-        "Junior Security Roles"
-    ]
+    status = "Open to Entry-Level Opportunities"
 ```
 
-I am a motivated Computer Science graduate interested in computer networking, network infrastructure, troubleshooting, and cybersecurity.
+I am a motivated Computer Science graduate with a foundation in Python programming, Django development, and Oracle Database fundamentals.
 
-With practical exposure to Python, Django, database interactions, and security-focused projects, I aim to combine software development knowledge with networking fundamentals to build reliable and secure IT environments.
+I have practical exposure to backend application development, database interactions, security monitoring, and cloud storage projects.
+
+My primary interests are computer networking, network infrastructure, troubleshooting, and cybersecurity.
+
+My goal is to combine networking knowledge and programming skills to build reliable and secure IT environments.
 
 ---
 
@@ -91,62 +99,86 @@ With practical exposure to Python, Django, database interactions, and security-f
 
 ### 🌐 Networking Fundamentals
 
-\<img src="[https://img.shields.io/badge/TCP%2FIP-BE185D?style=flat-square](https://img.shields.io/badge/TCP%2FIP-BE185D?style=flat-square)"/> \<img src="[https://img.shields.io/badge/OSI%20Model-BE185D?style=flat-square](https://img.shields.io/badge/OSI%20Model-BE185D?style=flat-square)"/> \<img src="[https://img.shields.io/badge/IPv4-BE185D?style=flat-square](https://img.shields.io/badge/IPv4-BE185D?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Subnetting-BE185D?style=flat-square](https://img.shields.io/badge/Subnetting-BE185D?style=flat-square)"/> \<img src="[https://img.shields.io/badge/MAC%20Addressing-BE185D?style=flat-square](https://img.shields.io/badge/MAC%20Addressing-BE185D?style=flat-square)"/>
+<img src="https://img.shields.io/badge/TCP%2FIP-BE185D?style=flat-square" alt="TCP/IP"/>
+<img src="https://img.shields.io/badge/OSI%20Model-BE185D?style=flat-square" alt="OSI Model"/>
+<img src="https://img.shields.io/badge/IPv4-BE185D?style=flat-square" alt="IPv4"/>
+<img src="https://img.shields.io/badge/Subnetting-BE185D?style=flat-square" alt="Subnetting"/>
+<img src="https://img.shields.io/badge/MAC%20Addressing-BE185D?style=flat-square" alt="MAC Addressing"/>
+<img src="https://img.shields.io/badge/TCP%20%2F%20UDP-BE185D?style=flat-square" alt="TCP UDP"/>
 
 ### 🔀 Routing & Switching
 
-\<img src="[https://img.shields.io/badge/Static%20Routing-6D28D9?style=flat-square](https://img.shields.io/badge/Static%20Routing-6D28D9?style=flat-square)"/> \<img src="[https://img.shields.io/badge/VLAN-6D28D9?style=flat-square](https://img.shields.io/badge/VLAN-6D28D9?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Ethernet-6D28D9?style=flat-square](https://img.shields.io/badge/Ethernet-6D28D9?style=flat-square)"/> \<img src="[https://img.shields.io/badge/ARP-6D28D9?style=flat-square](https://img.shields.io/badge/ARP-6D28D9?style=flat-square)"/>
+<img src="https://img.shields.io/badge/Static%20Routing-6D28D9?style=flat-square" alt="Static Routing"/>
+<img src="https://img.shields.io/badge/VLAN-6D28D9?style=flat-square" alt="VLAN"/>
+<img src="https://img.shields.io/badge/Ethernet-6D28D9?style=flat-square" alt="Ethernet"/>
+<img src="https://img.shields.io/badge/ARP-6D28D9?style=flat-square" alt="ARP"/>
 
-### 🛡️ Network Tools & Security
+### 🛡️ Network Tools
 
-\<img src="[https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square\&logo=wireshark\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Nmap-4A90E2?style=flat-square](https://img.shields.io/badge/Nmap-4A90E2?style=flat-square)"/> \<img src="[https://img.shields.io/badge/Windows%20CMD-0078D6?style=flat-square&logo=windows&logoColor=white](https://img.shields.io/badge/Windows%20CMD-0078D6?style=flat-square\&logo=windows\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square&logo=linux&logoColor=black](https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square\&logo=linux\&logoColor=black)"/>
+<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark"/>
+<img src="https://img.shields.io/badge/Nmap-4A90E2?style=flat-square" alt="Nmap"/>
+<img src="https://img.shields.io/badge/Windows%20CMD-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows CMD"/>
+<img src="https://img.shields.io/badge/Linux%20CLI-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux CLI"/>
 
 ### 💻 Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark](https://skillicons.dev/icons?i=python,cpp,html,css\&theme=dark)"/>
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark" alt="Programming Languages"/>
+</p>
 
 ### ⚙️ Frameworks & Databases
 
-\<img src="[https://skillicons.dev/icons?i=django,fastapi,sqlite,mysql&theme=dark](https://skillicons.dev/icons?i=django,fastapi,sqlite,mysql\&theme=dark)"/>
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi,sqlite,mysql&theme=dark" alt="Frameworks and Databases"/>
+</p>
 
 Additional knowledge: Oracle Database Fundamentals.
 
 ### 🧰 Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,windows,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,windows,linux\&theme=dark)"/>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux&theme=dark" alt="Development Tools"/>
+</p>
 
 ---
 
 ## `$ ls ~/projects`
 
-### 01. CyberSentinel X — Network & Security Monitoring
+### 01. CyberSentinel X
 
-\<img src="[https://img.shields.io/badge/PROJECT-SECURITY%20MONITORING-BE185D?style=flat-square](https://img.shields.io/badge/PROJECT-SECURITY%20MONITORING-BE185D?style=flat-square)"/>
+<img src="https://img.shields.io/badge/PROJECT-SECURITY%20MONITORING-BE185D?style=flat-square" alt="Security Monitoring"/>
+
+**Network & Security Monitoring Application**
 
 - Developing a local-first security monitoring application.
-- Windows security event review and authorized website security checks.
+- Windows security event review.
+- Authorized website security checks.
 - HTTP/HTTPS observations and connectivity diagnostics.
 - REST APIs and database-backed monitoring records.
 
 **Technology:** Python · FastAPI · SQLite
 
-Repository: [CyberSentinel-AI-SOC](https://github.com/divyabharathi2006/CyberSentinel-AI-SOC)
+<a href="https://github.com/divyabharathi2006/CyberSentinel-AI-SOC">View Repository →</a>
+
+---
 
 ### 02. Secure Cloud Storage Platform
 
-\<img src="[https://img.shields.io/badge/PROJECT-CLOUD%20STORAGE-6D28D9?style=flat-square](https://img.shields.io/badge/PROJECT-CLOUD%20STORAGE-6D28D9?style=flat-square)"/>
+<img src="https://img.shields.io/badge/PROJECT-CLOUD%20STORAGE-6D28D9?style=flat-square" alt="Cloud Storage"/>
 
-- Developed a web-based file storage application.
+- Developed a web-based file-storage application.
 - Authenticated file uploads and downloads.
 - File management functionality.
 
 **Technology:** Python · FastAPI · Database
 
-Repository: [Cloud Storage](https://github.com/divyabharathi2006/Cloud-Storage)
+<a href="https://github.com/divyabharathi2006/Cloud-Storage">View Repository →</a>
+
+---
 
 ### 03. Travel Safety for Women
 
-\<img src="[https://img.shields.io/badge/PROJECT-APPLICATION%20DEVELOPMENT-BE185D?style=flat-square](https://img.shields.io/badge/PROJECT-APPLICATION%20DEVELOPMENT-BE185D?style=flat-square)"/>
+<img src="https://img.shields.io/badge/PROJECT-APPLICATION%20DEVELOPMENT-BE185D?style=flat-square" alt="Application Development"/>
 
 - Designed and developed a Python-based application.
 - Focused on enhancing travel safety for women.
@@ -154,9 +186,11 @@ Repository: [Cloud Storage](https://github.com/divyabharathi2006/Cloud-Storage)
 
 **Technology:** Python
 
+---
+
 ### 04. ThreatScope — Security Operations Lab
 
-\<img src="[https://img.shields.io/badge/PROJECT-CYBERSECURITY%20LAB-6D28D9?style=flat-square](https://img.shields.io/badge/PROJECT-CYBERSECURITY%20LAB-6D28D9?style=flat-square)"/>
+<img src="https://img.shields.io/badge/PROJECT-CYBERSECURITY%20LAB-6D28D9?style=flat-square" alt="Cybersecurity Lab"/>
 
 - Security operations learning project.
 - Practical exploration of cybersecurity concepts.
@@ -176,10 +210,10 @@ Repository: [Cloud Storage](https://github.com/divyabharathi2006/Cloud-Storage)
 
 ## `$ cat certifications.txt`
 
-| Certification                     | Status    |
-| --------------------------------- | --------- |
+| Certification | Status |
+|:---|:---|
 | Advanced Data Science with Python | Completed |
-| Oracle Database Foundation        | Completed |
+| Oracle Database Foundation | Completed |
 
 ---
 
@@ -187,14 +221,14 @@ Repository: [Cloud Storage](https://github.com/divyabharathi2006/Cloud-Storage)
 
 **Bachelor of Computer Science**
 
-SSS College of Arts and Science
+SSS College of Arts and Science  
 Arcot, Tamil Nadu
 
 GPA: **7.2**
 
 **Higher Secondary Education (12th)**
 
-GVC Higher Secondary School
+GVC Higher Secondary School  
 Arcot, Tamil Nadu
 
 Percentage: **52%**
@@ -203,27 +237,29 @@ Percentage: **52%**
 
 ## `$ git stats --all`
 
-\<div align="center">
+<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=F472B6&icon_color=A78BFA&bg_color=0D1117&text_color=C9D1D9](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=F472B6\&icon_color=A78BFA\&bg_color=0D1117\&text_color=C9D1D9)"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=divyabharathi2006&show_icons=true&theme=tokyonight&hide_border=true&title_color=F472B6&icon_color=A78BFA&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Statistics"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=F472B6&bg_color=0D1117&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=F472B6\&bg_color=0D1117\&text_color=C9D1D9)"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyabharathi2006&layout=compact&theme=tokyonight&hide_border=true&title_color=F472B6&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="85%" src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=F472B6&fire=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=F472B6&sideLabels=A78BFA&dates=8B949E](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=tokyonight\&hide_border=true\&background=0D1117\&stroke=30363D\&ring=F472B6\&fire=A78BFA\&currStreakNum=C9D1D9\&sideNums=C9D1D9\&currStreakLabel=F472B6\&sideLabels=A78BFA\&dates=8B949E)"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=divyabharathi2006&theme=tokyonight&hide_border=true&background=0D1117&stroke=30363D&ring=F472B6&fire=A78BFA&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=F472B6&sideLabels=A78BFA&dates=8B949E" alt="GitHub Contribution Streak"/>
 
-\</div>
+</div>
 
 ---
 
-## `$ contribution --visualize`
+## `$ contribution --activity`
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake"/>
+<a href="https://github.com/divyabharathi2006?tab=repositories">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=divyabharathi2006&bg_color=0D1117&color=F472B6&line=A78BFA&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Activity"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
@@ -232,38 +268,40 @@ Percentage: **52%**
 ```console
 $ ping dinesh-kumar
 
-Pinging Dinesh Kumar R...
+Connecting to Dinesh Kumar R...
 
 [ONLINE] Network Engineering
+[ONLINE] Network Support
 [ONLINE] Cybersecurity
 [ONLINE] Python Development
 [ONLINE] Continuous Learning
 
 Connection established.
-Packet loss: 0%
+
 Status: READY TO COLLABORATE
+Packet loss: 0%
 ```
 
 ---
 
-\<div align="center">
+## `$ connect --with-me`
 
-### Let's Connect & Build Something Meaningful
+<div align="center">
 
-\<a href="mailto\:dinesheeee56\@gmail.com">
-\<img src="[https://img.shields.io/badge/Gmail-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact%20Me-BE185D?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="mailto:dinesheeee56@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-Contact%20Me-BE185D?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/divyabharathi2006">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&height=100&section=footer&color=0:0D1117,50:3B0764,100\:BE185D](https://capsule-render.vercel.app/api?type=rect\&height=100\&section=footer\&color=0:0D1117,50:3B0764,100\:BE185D)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=90&section=footer&color=0:0D1117,50:3B0764,100:BE185D" alt="Footer"/>
 
-**Think Different. Build Better. Stay Curious.**
+### Think Different. Build Better. Stay Curious.
 
-\<sub>© Dinesh Kumar R | Network Engineering • Cybersecurity • Development\</sub>
+<sub>© Dinesh Kumar R | Network Engineering • Cybersecurity • Development</sub>
 
-\</div>
+</div>
